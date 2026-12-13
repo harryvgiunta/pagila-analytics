@@ -9,9 +9,19 @@ to pagila.sqlite3 for single-file schema browsing before the first build.
 Source and permission
 ---------------------
 
-Pagila by Devrim Gunduz is a PostgreSQL port of Sakila, originally developed
-by Mike Hillyer of the MySQL AB documentation team. The upstream copyright
-and permission notice are reproduced verbatim in LICENSE.txt. Source revision:
+The schema and data come from Pagila v3.1.0, maintained by Devrim Gündüz
+and the Pagila contributors. The upstream release history credits David
+Fetter, Ganeshan Venkataraman and Adrian Klaver for schema improvements.
+https://github.com/devrimgunduz/pagila/graphs/contributors
+
+Thank you to Robert Treat for his work on the PostgreSQL port and to Mike
+Hillyer of the MySQL AB documentation team for creating the original Sakila
+sample database.
+https://github.com/xzilla/pagila
+https://dev.mysql.com/doc/sakila/en/sakila-introduction.html
+
+The upstream copyright and permission notice is reproduced verbatim in
+LICENSE.txt. Source revision:
 https://github.com/devrimgunduz/pagila/tree/fef9675714cfba1756df4719b5e36075a7ddf90e
 
 Exact inputs (SHA-256):

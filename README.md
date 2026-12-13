@@ -2,6 +2,8 @@
 
 A DVD rental warehouse you can build locally with dbt. **15 models, 64 data tests, and two models for you to add.** The SQLite input is included. No server, cloud account, API key or Docker required.
 
+**Data credits:** Thank you to [Devrim Gündüz](https://github.com/devrimgunduz) and the [Pagila contributors](https://github.com/devrimgunduz/pagila/graphs/contributors) for the [Pagila v3.1.0](https://github.com/devrimgunduz/pagila/tree/fef9675714cfba1756df4719b5e36075a7ddf90e) schema and DVD rental data used here. We also thank [Robert Treat](https://github.com/xzilla/pagila) for his work on the PostgreSQL port and **Mike Hillyer** of the MySQL AB documentation team for creating [Sakila](https://dev.mysql.com/doc/sakila/en/sakila-introduction.html), the original sample database.
+
 ## Open the project
 
 For your own remote, choose **[Use this template](https://github.com/harryvgiunta/pagila-analytics/generate)** and clone your copy. To work locally instead:
@@ -93,4 +95,4 @@ dbt build --profiles-dir "<private-directory>" --target dev --target-path target
 
 ## Licenses
 
-The [project](LICENSE) and [Pagila sample data](data/LICENSE.txt) have separate MIT notices. See [data provenance](data/PROVENANCE.txt) for conversion details and the pinned input hashes.
+The [dbt project license](LICENSE) covers the analytics project. The SQLite snapshot is a conversion of Pagila, not an independently created dataset. See the [original copyright and permission notice](data/LICENSE.txt) and [data provenance](data/PROVENANCE.txt) for the source revision, conversion details and input hashes.
