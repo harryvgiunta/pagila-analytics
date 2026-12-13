@@ -1,0 +1,16 @@
+name: pagila_analytics
+version: '1.0.0'
+config-version: 2
+profile: pagila_analytics
+
+model-paths: [models]
+test-paths: [tests]
+clean-targets: [target, dbt_packages]
+
+models:
+  pagila_analytics:
+    # SQLite views cannot refer to an attached database. Copy the source
+    # projections into the local warehouse, never into the input snapshot.
+    +materialized: table
+    pagila_analytics_row_count:
+      +materialized: view

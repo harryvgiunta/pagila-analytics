@@ -1,0 +1,80 @@
+version: 2
+sources:
+- name: raw_input
+  schema: public
+  quoting:
+    schema: true
+    identifier: true
+  tables:
+  - name: records
+    identifier: film
+    columns:
+    - name: film_id
+    - name: title
+    - name: release_year
+    - name: rating
+    - name: length
+    - name: rental_duration
+    - name: rental_rate
+  - name: inventory
+    identifier: inventory
+    columns:
+    - name: inventory_id
+    - name: film_id
+    - name: store_id
+  - name: rental
+    identifier: rental
+    columns:
+    - name: rental_id
+    - name: inventory_id
+    - name: customer_id
+    - name: staff_id
+    - name: rental_date
+    - name: return_date
+  - name: payment
+    identifier: payment
+    columns:
+    - name: payment_id
+    - name: rental_id
+    - name: customer_id
+    - name: payment_date
+    - name: amount
+  - name: customer
+    identifier: customer
+    columns:
+    - name: customer_id
+    - name: store_id
+    - name: address_id
+    - name: first_name
+    - name: last_name
+    - name: create_date
+  - name: store
+    identifier: store
+    columns:
+    - name: store_id
+    - name: manager_staff_id
+    - name: address_id
+  - name: staff
+    identifier: staff
+    columns:
+    - name: staff_id
+    - name: first_name
+    - name: last_name
+    - name: store_id
+  - name: address
+    identifier: address
+    columns:
+    - name: address_id
+    - name: district
+    - name: city_id
+  - name: city
+    identifier: city
+    columns:
+    - name: city_id
+    - name: city
+    - name: country_id
+  - name: country
+    identifier: country
+    columns:
+    - name: country_id
+    - name: country

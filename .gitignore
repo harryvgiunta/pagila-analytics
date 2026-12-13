@@ -1,0 +1,31 @@
+# Local warehouse, SQLite journals and dbt artifacts
+*.sqlite3*
+*.db
+*.db-*
+!/data/public.db
+/target/
+/logs/
+/dbt_packages/
+/dbt_modules/
+.dbt/
+.user.yml
+
+# Never add private connection settings. The root SQLite profile contains no secrets.
+.env
+.env.*
+profiles.yml
+profiles.yaml
+!/profiles.yml
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+service-account*.json
+
+# Editor and Python state
+.venv/
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
